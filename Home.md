@@ -1,4 +1,4 @@
-Luxor Labs Explorer Refactor
+# Luxor Labs Explorer Refactor
 
 The Sia Explorer operates by scanning the Consensus set.  
 
@@ -9,7 +9,7 @@ The block facts contain cumulative stats about the state of the blockchain; e.g.
 The block itself is retrieved from the consensus, along with it's transactions.  The block facts are returned as part of the payload in the API
 
 
-#Additions
+# Additions
 The routes that exist today will not change.  
 
 We will add the additional block routes
