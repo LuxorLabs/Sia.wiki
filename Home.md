@@ -12,7 +12,14 @@ The block itself is retrieved from the consensus, along with it's transactions. 
 # Additions
 The routes that exist today will not change.  
 
-We will add the additional block routes
+/explorer will return the current block, which is defined as the last block added to consensus
+
+/explorer/pending will return the pending block, which is defined as the block currently being mined.  It contains a real-time list of transactions that have been broadcast.
+
+To subscribe to the websockets: 
+/explorer/ws
+/explorer/tx/ws
+
+We will add additional parameters to the blocks route.  These are mutually exclusive with "height"
 /explorer/blocks?from=${from}&to=${to} - This will allow clients to get a list of blocks from the explorer
-/explorer/blocks - This will return the current block with all pending transactions
 
